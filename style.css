@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; text-align:center; padding:20px; background: #f0f0f0; }
+h1 { color:#333; }
+input, select, button { padding:10px; margin:5px; border-radius:6px; }
+.hidden { display:none; }
+#traitsContainer { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:20px 0; }
+.trait-card { background:white; padding:10px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.2); }
+.yes-btn { background:green; color:white; margin-right:5px; }
+.no-btn { background:red; color:white; }
+.yes-btn.active, .no-btn.active { transform: scale(1.1); opacity:1; }
+.yes-btn:not(.active), .no-btn:not(.active) { opacity:0.5; }
+#ratingsList { background:white; padding:10px; border-radius:8px; margin-top:10px; text-align:left; max-width:500px; margin:auto; }
+.starsRating input { display:none; }
+.starsRating label { font-size:30px; color:gray; cursor:pointer; }
+.starsRating input:checked ~ label { color: gold; }
